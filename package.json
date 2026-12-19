@@ -1,0 +1,17 @@
+{
+  "name": "chunk-coordinates",
+  "version": "1.0.0",
+  "description": "Translate Minecraft Java block, chunk, region and portal coordinates.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
